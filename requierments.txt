@@ -10,3 +10,6 @@ tiktoken
 
 omegaconf
 ipykernel
+
+tqdm
+transformers

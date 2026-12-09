@@ -4,3 +4,16 @@ __pycache__/
 .env
 .venv/
 venv/
+
+# Model weights
+*.pth
+*.pt
+*.bin
+*.safetensors
+*.onnx
+
+# Checkpoints
+checkpoints/
+
+# Datasets
+data/
